@@ -1,0 +1,185 @@
+body{
+background:#cb9b00;
+font-family: Arial;
+margin:0;
+color:white;
+}
+
+/* container */
+
+.container{
+width:100%;
+max-width:520px;
+margin:auto;
+padding:0 15px;
+box-sizing:border-box;
+}
+
+/* cover */
+
+.cover img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+/* logo */
+
+.logoBox{
+width:110px;
+height:90px;
+background:#000;
+border-radius:25px;
+margin:auto;
+margin-top:-55px;
+display:flex;
+align-items:center;
+justify-content:center;
+box-shadow:0 0 20px rgba(0,0,0,.5);
+}
+
+.logoBox img{
+width:70px;
+}
+
+/* texts */
+
+.title{
+color:#fcfff9;
+margin-top:10px;
+font-size:50px;
+text-align:center;
+}
+
+.desc{
+font-size:18px;
+margin:10px;
+text-align:center;
+}
+
+.follow{
+opacity:.7;
+text-align:center;
+}
+
+/* social row */
+
+.socialRow{
+display:flex;
+justify-content:center;
+gap:12px;
+margin:25px 0;
+}
+
+.btn{
+flex:1;
+height:90px;
+border-radius:22px;
+font-size:16px;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+.btn i{
+font-size:30px;
+margin-bottom:6px;
+}
+
+.btn:hover{
+transform:translateY(-6px) scale(1.06);
+filter:brightness(1.1);
+}
+
+/* colors + glow */
+
+.face{
+background:#1877f2;
+box-shadow:
+0 0 8px #1877f2,
+0 0 20px #1877f2,
+0 0 40px rgba(24,119,242,.6);
+}
+
+.whats{
+background:#22c55e;
+box-shadow:
+0 0 8px #22c55e,
+0 0 20px #22c55e,
+0 0 40px rgba(34,197,94,.6);
+}
+
+.insta{
+background:#e1306c;
+box-shadow:
+0 0 8px #e1306c,
+0 0 20px #e1306c,
+0 0 40px rgba(225,48,108,.6);
+}
+
+.tiktok{
+background:#000;
+box-shadow:
+0 0 8px #000,
+0 0 20px #000,
+0 0 40px rgba(0,0,0,.6);
+}
+
+/* cards */
+
+.card{
+background:#151b22;
+margin:15px;
+padding:18px;
+border-radius:15px;
+display:flex;
+gap:15px;
+align-items:center;
+text-align:right;
+color:white;
+text-decoration:none;
+transition:.25s;
+}
+
+.card:hover{
+transform:scale(1.03);
+background:#1c2430;
+}
+
+.card i{
+font-size:22px;
+}
+
+/* footer */
+
+.footerPro{
+margin:40px 0;
+font-size:20px;
+text-align:center;
+}
+
+.footerPro a{
+text-decoration:none;
+background:linear-gradient(90deg,#60a5fa,#22c55e,#a855f7);
+background-size:200%;
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+transition:.4s;
+filter:drop-shadow(0 0 6px rgba(96,165,250,.4));
+}
+
+.footerPro a:hover{
+background-position:right;
+filter:drop-shadow(0 0 12px rgba(168,85,247,.7));
+transform:scale(1.05);
+}
+
+.phoneLink{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
